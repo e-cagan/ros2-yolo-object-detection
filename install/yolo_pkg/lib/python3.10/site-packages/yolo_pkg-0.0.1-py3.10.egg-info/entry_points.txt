@@ -1,0 +1,4 @@
+[console_scripts]
+detector_node = yolo_pkg.detector_node:main
+flight_control_node = yolo_pkg.flight_control_node:main
+

@@ -1,0 +1,4 @@
+opencv-python
+setuptools
+torch
+ultralytics

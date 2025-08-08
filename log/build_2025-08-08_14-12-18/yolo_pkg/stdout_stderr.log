@@ -1,0 +1,40 @@
+running egg_info
+creating ../../build/yolo_pkg/yolo_pkg.egg-info
+writing ../../build/yolo_pkg/yolo_pkg.egg-info/PKG-INFO
+writing dependency_links to ../../build/yolo_pkg/yolo_pkg.egg-info/dependency_links.txt
+writing entry points to ../../build/yolo_pkg/yolo_pkg.egg-info/entry_points.txt
+writing requirements to ../../build/yolo_pkg/yolo_pkg.egg-info/requires.txt
+writing top-level names to ../../build/yolo_pkg/yolo_pkg.egg-info/top_level.txt
+writing manifest file '../../build/yolo_pkg/yolo_pkg.egg-info/SOURCES.txt'
+reading manifest file '../../build/yolo_pkg/yolo_pkg.egg-info/SOURCES.txt'
+adding license file 'LICENSE'
+writing manifest file '../../build/yolo_pkg/yolo_pkg.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/cagan/yolo_ws/build/yolo_pkg/build
+creating /home/cagan/yolo_ws/build/yolo_pkg/build/lib
+creating /home/cagan/yolo_ws/build/yolo_pkg/build/lib/yolo_pkg
+copying yolo_pkg/detector_node.py -> /home/cagan/yolo_ws/build/yolo_pkg/build/lib/yolo_pkg
+copying yolo_pkg/flight_control_node.py -> /home/cagan/yolo_ws/build/yolo_pkg/build/lib/yolo_pkg
+copying yolo_pkg/__init__.py -> /home/cagan/yolo_ws/build/yolo_pkg/build/lib/yolo_pkg
+running install
+running install_lib
+creating /home/cagan/yolo_ws/install/yolo_pkg/lib/python3.10/site-packages/yolo_pkg
+copying /home/cagan/yolo_ws/build/yolo_pkg/build/lib/yolo_pkg/detector_node.py -> /home/cagan/yolo_ws/install/yolo_pkg/lib/python3.10/site-packages/yolo_pkg
+copying /home/cagan/yolo_ws/build/yolo_pkg/build/lib/yolo_pkg/flight_control_node.py -> /home/cagan/yolo_ws/install/yolo_pkg/lib/python3.10/site-packages/yolo_pkg
+copying /home/cagan/yolo_ws/build/yolo_pkg/build/lib/yolo_pkg/__init__.py -> /home/cagan/yolo_ws/install/yolo_pkg/lib/python3.10/site-packages/yolo_pkg
+byte-compiling /home/cagan/yolo_ws/install/yolo_pkg/lib/python3.10/site-packages/yolo_pkg/detector_node.py to detector_node.cpython-310.pyc
+byte-compiling /home/cagan/yolo_ws/install/yolo_pkg/lib/python3.10/site-packages/yolo_pkg/flight_control_node.py to flight_control_node.cpython-310.pyc
+byte-compiling /home/cagan/yolo_ws/install/yolo_pkg/lib/python3.10/site-packages/yolo_pkg/__init__.py to __init__.cpython-310.pyc
+running install_data
+creating /home/cagan/yolo_ws/install/yolo_pkg/share/ament_index
+creating /home/cagan/yolo_ws/install/yolo_pkg/share/ament_index/resource_index
+creating /home/cagan/yolo_ws/install/yolo_pkg/share/ament_index/resource_index/packages
+copying resource/yolo_pkg -> /home/cagan/yolo_ws/install/yolo_pkg/share/ament_index/resource_index/packages
+copying package.xml -> /home/cagan/yolo_ws/install/yolo_pkg/share/yolo_pkg
+running install_egg_info
+Copying ../../build/yolo_pkg/yolo_pkg.egg-info to /home/cagan/yolo_ws/install/yolo_pkg/lib/python3.10/site-packages/yolo_pkg-0.0.1-py3.10.egg-info
+running install_scripts
+Installing detector_node script to /home/cagan/yolo_ws/install/yolo_pkg/lib/yolo_pkg
+Installing flight_control_node script to /home/cagan/yolo_ws/install/yolo_pkg/lib/yolo_pkg
+writing list of installed files to '/home/cagan/yolo_ws/build/yolo_pkg/install.log'
